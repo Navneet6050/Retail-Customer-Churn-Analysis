@@ -13,7 +13,7 @@ st.set_page_config(layout="wide", page_title="Retail Customer Churn Analysis Das
 def load_data():
     """Loads the feature-engineered data with predictions."""
     try:
-        df = pd.read_csv(r'data\processed\customer_churn_predictions.csv')
+        df = pd.read_csv('data/processed/customer_churn_predictions.csv')
         return df
     except FileNotFoundError:
         st.error("Error: 'customer_churn_predictions.csv' not found. Please ensure 02_feature_engineering.ipynb and 04_dashboard_insights.ipynb were run.")
@@ -26,7 +26,7 @@ def load_data():
 def load_model():
     """Loads the best trained churn prediction model."""
     try:
-        model = joblib.load(r'models\best_churn_model.joblib')
+        model = joblib.load('models/best_churn_model.joblib')
         return model
     except FileNotFoundError:
         st.error("Error: 'best_churn_model.joblib' not found. Please ensure 03_model_training_and_evaluation.ipynb was run and the model was saved.")

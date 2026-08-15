@@ -132,7 +132,7 @@ cd Retail-Customer-Churn-Analysis
 python -m venv venv
 
 # On Windows:
-.env\Scriptsctivate
+.\venv\Scripts\activate
 
 # On macOS/Linux:
 source venv/bin/activate
@@ -228,7 +228,7 @@ Retail-Customer-Churn-Analysis/
 
 ## Contact
 
-- **Your Name**: Sanjay Krishna MV  
-- **GitHub**: https://github.com/SANJAY-KRISHNA-MV  
-- **LinkedIn**: https://www.linkedin.com/in/sanjay-krishna-mv/
-- **Email**: sanjaymvkrishna@gmail.com
+- **Your Name**: Navneet Kumar  
+- **GitHub**: https://github.com/Navneet6050  
+- **LinkedIn**: https://www.linkedin.com/in/contactnavneet04/
+- **Email**: n.navneetk04@gmail.com

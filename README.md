@@ -228,7 +228,7 @@ Retail-Customer-Churn-Analysis/
 
 ## Contact
 
-- **Your Name**: Navneet Kumar  
+- **Name**: Navneet Kumar  
 - **GitHub**: https://github.com/Navneet6050  
 - **LinkedIn**: https://www.linkedin.com/in/contactnavneet04/
 - **Email**: n.navneetk04@gmail.com
